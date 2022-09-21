@@ -1,5 +1,3 @@
-# Daily meeting 09/09
-
 Esta reunión consistió en un **brainstorming** con los integrantes de grupo. En la misma se llegó a las siguientes ideas de proyectos:
 
 * PetSitter: Sitio web donde se registrarán potenciales cuidadores de mascotas y a su vez los dueños de las mismas. Se pondrán en contacto y eligirán la modalidad de cuidado (en casa del cuidador o del dueño). También se podrán contratar servicios alternativos como paseos.
