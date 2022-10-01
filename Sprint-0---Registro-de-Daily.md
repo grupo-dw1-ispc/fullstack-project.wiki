@@ -1,4 +1,4 @@
-# Daily meeting 09 09
+# Daily meeting 09/09
 
 Esta reunión consistió en un **brainstorming** con los integrantes de grupo. En la misma se llegó a las siguientes ideas de proyectos:
 
@@ -9,3 +9,14 @@ Esta reunión consistió en un **brainstorming** con los integrantes de grupo. E
 * Workflix: Marketplace de oficios donde plomeros, pintores, albañiles y otros trabajadores de mantenimiento y servicios puedan ser contactados dentro de la plataforma y ser calificados por los clientes una vez terminados los trabajos, de esta manera se espera aumentar su visibilidad y transparentar su nivel de profesionalismo para adquirir más y mejores trabajos dentro de la plataforma a la hora de la búsqueda.
 
 * mivideocurriculum.com: Es una especie de linkedin pero con videocurriculums de un minuto de duración. Pueden registrarse también las agencias de búsqueda.
+
+
+# Daily meeting 23/09
+
+* Editamos el documento IEEE 830 terminando de definir las historias de usuarios y tareas.
+
+
+# Daily meeting 30/10 
+
+* Comenzamos el diagrama del sitio.
+* Decidimos quienes se dedicarán al front end y quienes al back end para así luego repartir las tareas del kanban board.
