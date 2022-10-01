@@ -16,7 +16,7 @@ Esta reunión consistió en un **brainstorming** con los integrantes de grupo. E
 * Editamos el documento IEEE 830 terminando de definir las historias de usuarios y tareas.
 
 
-# Daily meeting 30/10 
+# Daily meeting 30/09
 
 * Comenzamos el diagrama del sitio.
 * Decidimos quienes se dedicarán al front end y quienes al back end para así luego repartir las tareas del kanban board.
