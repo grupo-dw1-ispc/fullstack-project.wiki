@@ -20,3 +20,10 @@ Esta reunión consistió en un **brainstorming** con los integrantes de grupo. E
 
 * Comenzamos el diagrama del sitio.
 * Decidimos quienes se dedicarán al front end y quienes al back end para así luego repartir las tareas del kanban board.
+
+
+# Daily meeting 02/10
+* Se armó el kanban board en github.
+* Se terminó de definir el mapa de sitio.
+* Se esbozó el diseño de la web para diferentes plataformas (mobile y web).
+
