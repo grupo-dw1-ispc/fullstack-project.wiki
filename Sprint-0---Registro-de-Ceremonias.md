@@ -31,23 +31,23 @@ Esta reunión consistió en un **brainstorming** con los integrantes de grupo. E
 * Se esbozó el diseño de la web para diferentes plataformas (mobile y web).
 
 # Retrospective Meeting
-* ¿Qué queremos mejorar? 
--La división de tareas para que se más puntual y detallada.
--El compromiso de algunos integrantes del grupo.
--La asistencia a las daily meetings de algunos integrantes.
+***¿Qué queremos mejorar?***
+* La división de tareas para que se más puntual y detallada.
+* El compromiso de algunos integrantes del grupo.
+* La asistencia a las daily meetings de algunos integrantes.
 
-* ¿Qué hicimos bien?
--Cumplimos con las fechas establecidas en tiempo y forma.
--Pudimos resolver contratiempos con algunas tareas inconclusas de manera prolija y organizada.
--Algunos integrantes del grupo además de realizar sus tareas asignadas y avanzar en otras tareas que fueron surgiendo.
--Excelente comunicación a través de whatsapp de lo hablado en las reuniones a los compañeros que no pudieron asistir.
+***¿Qué hicimos bien?***
+* Cumplimos con las fechas establecidas en tiempo y forma.
+* Pudimos resolver contratiempos con algunas tareas inconclusas de manera prolija y organizada.
+* Algunos integrantes del grupo además de realizar sus tareas asignadas y avanzar en otras tareas que fueron surgiendo.
+* Excelente comunicación a través de whatsapp de lo hablado en las reuniones a los compañeros que no pudieron asistir.
 
-* ¿Qué debemos empezar a hacer?
--Poner fechas límites bien definidas para la finalización de las tareas ya que así tendremos tiempo de reasignarlas en el caso que algún integrante del grupo no pueda terminarlas.
--Organizar horarios para las meetings de forma anticipada para que todos puedan organizarse y participar.
+***¿Qué debemos empezar a hacer?***
+* Poner fechas límites bien definidas para la finalización de las tareas ya que así tendremos tiempo de reasignarlas en el caso que algún integrante del grupo no pueda terminarlas.
+* Organizar horarios para las meetings de forma anticipada para que todos puedan organizarse y participar.
 
-* ¿Qué debemos dejar de hacer?
--Centralizar tareas en un pequeño grupo de personas.
--Alargar la duración de las meetings.
+***¿Qué debemos dejar de hacer?***
+* Centralizar tareas en un pequeño grupo de personas.
+* Alargar la duración de las meetings.
 
 
