@@ -10,3 +10,8 @@
 # Daily meeting 04/10 
 
 *Se repartieron (entre los integrantes del grupo) las tareas a realizar en el sprint 1.
+
+# Daily meeting 11/10 
+
+*Se reasignaron y crearon nuevas tareas entre los integrantes del equipo.
+
