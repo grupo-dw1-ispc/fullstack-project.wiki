@@ -18,7 +18,9 @@
 # Daily meeting 11/10 
 
 * Se reasignaron y crearon nuevas tareas entre los integrantes del equipo.
+* Se realiza la implementación del footer en todas las vistas de la plataforma.
+* Se avanza sopbre un informe/diagrama implementando el modelo MVC.
 
-***
+***Debido a que se pudo avanzar de manera organizada y veloz con el frontend se reasignan algunas tareas de backend a fin de que todos los integrantes puedan aportar sus conocimientos***
 
 
