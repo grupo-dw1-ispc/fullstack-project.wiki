@@ -30,7 +30,7 @@ Esta reunión consistió en un **brainstorming** con los integrantes de grupo. E
 * Se terminó de definir el mapa de sitio.
 * Se esbozó el diseño de la web para diferentes plataformas (mobile y web).
 
-# Retrospective Meeting
+# Sprint Retrospective
 ***¿Qué queremos mejorar?***
 * La división de tareas para que se más puntual y detallada.
 * El compromiso de algunos integrantes del grupo.
