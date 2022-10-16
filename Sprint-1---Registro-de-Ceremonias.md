@@ -22,3 +22,10 @@
 * Se avanza sobre un informe/diagrama implementando el modelo MVC.
 
 ***Debido a que se pudo avanzar de manera organizada y veloz con el frontend se reasignan algunas tareas de backend a fin de que todos los integrantes puedan aportar sus conocimientos.***
+
+# Daily meeting 14/10
+
+* Se terminó el diagrama DER de la base de datos.
+* Se finalizó el diagrama MVC.
+
+ ***A esta reunión se conectaron gran parte de los integrantes del equipo por lo cual se pudo avanzar de manera organizada con el diseño del backend y terminar el Sprint sin contratiempos.***
