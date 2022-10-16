@@ -30,7 +30,7 @@
 
  ***A esta reunión se conectaron gran parte de los integrantes del equipo por lo cual se pudo avanzar de manera organizada con el diseño del backend y terminar el Sprint sin contratiempos.***
 
-# Retrospective Meeting
+# Sprint Retrospective
 ***¿Qué queremos mejorar?***
 
 * El compromiso de algunos integrantes del grupo aún es un tema a mejorar ya que es muy dificil trabajar si no todos se dedican al 100% en el proyecto.
