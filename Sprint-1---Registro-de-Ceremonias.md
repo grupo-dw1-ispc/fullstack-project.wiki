@@ -29,3 +29,20 @@
 * Se finalizó el diagrama MVC.
 
  ***A esta reunión se conectaron gran parte de los integrantes del equipo por lo cual se pudo avanzar de manera organizada con el diseño del backend y terminar el Sprint sin contratiempos.***
+
+Retrospective Meeting
+¿Qué queremos mejorar?
+
+El compromiso de algunos integrantes del grupo aún es un tema a mejorar ya que es muy dificil trabajar si no todos se dedican al 100% en el proyecto.
+El compromiso en avisar si no se llega a cumplir con los tiempos de alguna tarea. Es muy importante mantener al equipo informado de cualquier contratiempo que pudiera surgirnos para reasignar las tareas sin perjudicar a los demás miembreos.
+
+¿Qué hicimos bien?
+
+La buena organización del equipo nos permitió cumplir con las fechas establecidas en tiempo y forma sin contratiempos.
+Pudimos ayudarnos y colaborar para finalizar algunas tareas que quedaban pendientes.
+Comunicamos de manera detallada lo hablado en las meetings a los compañeros que no pudieron asistir.
+La cantidad adecuada de meetings por semana nos ayuda a poder estar al día con las novedades de todo el equipo.
+
+¿Qué debemos empezar a hacer?
+
+Asignar las tareas de mayor envergadura a los miembros más comprometidos del equipo para que así no haya contratiempos y se pueda continuar avanzando en el proyecto de manera prolija.
