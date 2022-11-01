@@ -6,7 +6,7 @@
 
 # Sprint Meeting 31/10
 * Se hizo un repaso de las tareas pendientes y se estipularon fechas límites a fin de terminar con tiempo el sprint 2.
-*Además se hizo una breve introducción a la metodología de trabajo que adoptaremos para concretar el proyecto en Wordpress a fin de poder terminarlo y linkearlo al trabajo integrador de Programación 2.
+* Además se hizo una breve introducción a la metodología de trabajo que adoptaremos para concretar el proyecto en Wordpress a fin de poder terminarlo y linkearlo al trabajo integrador de Programación 2.
 
 ***La gran mayoria de los miembros del equipo pudo asistir a esta meeting. Mejoró la comunicación y dinámica de trabajo en el equipo.***
 
