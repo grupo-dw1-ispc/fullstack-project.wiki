@@ -12,3 +12,9 @@
 
 # Daily Meeting 14/11
 Nos reunimos para filmar el video de presentación del Proyecto Integrador. Pudieron participar los 8 integrantes del grupo que llegamos al final del Sprint 2: Marcelo Delgado, Natalin Acuña, Andrea Caligiuri, Valentino Lorenti, Erick López, Fernando Lucchesi, Ignacio Peña y Damián Ledesma.
+
+# Sprint Retrospective
+***Cierre***
+
+* Gracias al compromiso de algunos integrantes del equipo se pudo finalizar el trabajo. Lamentablemente no se pudo mejorar la organización de tiempos y hubo tareas que se entregaron muy sobre la hora de cierre. Debemos mejorar eso para el año que viene. 
+* Como positivo se destaca que hubo colaboración entre compañeros para finalizar algunas tareas que quedaban pendientes.
