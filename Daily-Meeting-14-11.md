@@ -1,0 +1,2 @@
+Nos reunimos para filmar el video de presentación del Proyecto Integrador. 
+Pudieron participar los 8 integrantes del grupo que llegamos al final del Sprint 2: Marcelo Delgado, Natalin Acuña, Andrea Caligiuri, Valentino Lorenti, Erick López, Fernando Lucchesi, Ignacio Peña y Damián Ledesma.
