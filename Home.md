@@ -12,9 +12,6 @@
 
 #***En el siguiente link podrán encontrar nuestra web***
 
-***
-https://grupo-dw1-ispc.github.io/fullstack-project/
-
 # https://workflix.com.ar
 ***
 
